@@ -1,0 +1,8 @@
+{
+  "name": "Base Persona",
+  "icon": "[https://base.org/img/logo.svg](https://base.org/img/logo.svg)",
+  "description": "Analyze your onchain identity on Base.",
+  "categories": ["social", "utility"],
+  "homepage_url": "[https://your-app-url.vercel.app](https://your-app-url.vercel.app)",
+  "app_url": "[https://your-app-url.vercel.app](https://your-app-url.vercel.app)"
+}
